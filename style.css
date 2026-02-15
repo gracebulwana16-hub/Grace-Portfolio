@@ -1,0 +1,60 @@
+body{
+font-family:Arial, sans-serif;
+background-color: burlywood;
+margin: 0;
+justify-content: center;
+text-align: center;
+align-items: center;
+text-emphasis-color: black;
+}
+
+.container{
+ padding: 20px;
+ margin: 0 auto;  
+ width: 80%; 
+}
+
+
+
+.MELO h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    align-items: center;
+    text-align: center;
+}
+
+.MELO {
+    margin-bottom: 1rem;
+    color: black;
+}
+
+.MELO img{
+    width: 80px;
+    max:width 80px;
+    height: 110px;
+    border-radius: 12px;
+    position: center;
+
+}
+
+.GRACE{
+    background-color: grey;
+
+}
+
+.skill{
+ border-radius: 5px; 
+ margin: 5px;
+ padding: 10px 20px;  
+}
+
+.press{
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 10px;
+    display: block;
+    background: palevioletred;
+    margin:0 auto;
+    display: flex;
+}
